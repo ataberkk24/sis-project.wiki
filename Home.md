@@ -34,14 +34,14 @@ Docker containers orchestrated with Bash scripts (Docker Compose is not used).
 - [Projects board](https://github.com/users/ataberkk24/projects/1)
 - [Milestones](https://github.com/ataberkk24/sis-project/milestones)
 - [Issues](https://github.com/ataberkk24/sis-project/issues)
-- Docker Hub image: `ataberk24/sis-project-app` (link added after the first push)
+- Docker Hub image: [ataberk24/sis-project-app](https://hub.docker.com/r/ataberk24/sis-project-app)
 
 ## Weekly progress
 
 | Week | Dates | Focus | Note |
 |---|---|---|---|
 | 1 | 25/11 – 01/12 | Setup & planning | [[Week 1 Progress]] |
-| 2 | 02/12 – 08/12 | Docker & Bash orchestration | – |
+| 2 | 02/12 – 08/12 | Docker & Bash orchestration | [[Week 2 Progress]] |
 | 3 | 09/12 – 18/12 | Application, tests & release | – |
 
 ## Workflow
