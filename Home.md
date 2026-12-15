@@ -42,6 +42,7 @@ Docker containers orchestrated with Bash scripts (Docker Compose is not used).
 |---|---|---|---|
 | 1 | 25/11 – 01/12 | Setup & planning | [[Week 1 Progress]] |
 | 2 | 02/12 – 08/12 | Docker & Bash orchestration | [[Week 2 Progress]] |
+| 3 | 09/12 – 15/12 | C++ application, tests, CI & docs | [[Week 3 Progress]] |
 | 3 | 09/12 – 18/12 | Application, tests & release | – |
 
 ## Workflow
